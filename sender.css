@@ -1,0 +1,58 @@
+#video_call {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* display: block; */
+  display: none;
+}
+
+#local_video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: 16px;
+  border-radius: 16px;
+  max-width: 20%;
+  max-height: 20%;
+  background-color: #fff;
+}
+#remote_video {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+}
+
+.video_action {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  padding: 16px 20px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 20px;
+  border: none;
+}
+.input_actionBtn {
+  background-color: #96b5f8;
+  color: #fff;
+}
+.video_actionBtn {
+  background-color: #fff4ab;
+  color: #242424;
+}
+
+.username_input {
+  margin-bottom: 8px;
+  padding: 16px 20px;
+  border-radius: 16px;
+  font-size: 20px;
+  border: 2px solid #96b5f8;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../sender.css" />
+    <title>Receive 接受方</title>
+  </head>
+  <body>
+    <div>
+      <input
+        type="text"
+        id="username_input"
+        class="username_input"
+        placeholder="Enter your Name"
+      />
+      <br />
+      <!-- <button class="input_actionBtn" onclick="sendUserName()">Send</button> -->
+      <button class="input_actionBtn" onclick="joinCall()">Join Call</button>
+
+      <div id="video_call">
+        <video mute id="local_video" autoplay></video>
+        <video id="remote_video" autoplay></video>
+        <div class="video_action">
+          <button class="video_actionBtn" onclick="muteVideo()">
+            Mute Video
+          </button>
+          <button class="video_actionBtn" onclick="muteAudio()">
+            Mute Audio
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="./receiver.js"></script>
+  </body>
+</html>
